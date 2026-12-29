@@ -2,6 +2,7 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
+
 ## Badge component
 ## A small inline label for a short status or descriptor.
 
@@ -129,14 +130,8 @@ firefox-promo-banner-switch-cta = { -brand-firefox } браузеріне ауы
 footer-nav-label = Төменгі колонтитул
 # Link to the Mozilla accounts help site
 footer-help-link = Көмек
-# Hidden text on the button that opens the language and theme settings. A screen reader says it before the name of the current language.
-footer-preferences-button = Тіл және тема
-# Hidden text on the settings button when it only opens the language setting. A screen reader says it before the name of the current language.
-footer-preferences-button-language = Тіл
-# Hidden text on the settings button when it only opens the theme setting. A screen reader says it before the name of the current theme.
+# Hidden label of the footer menu that changes the colour theme. A screen reader says it before the current choice.
 footer-preferences-button-theme = Тема
-# Label for the group of theme choices: System, Light, Dark
-footer-theme-legend = Тема
 
 ## FormPasswordInlineCriteria
 
@@ -266,10 +261,6 @@ signin-recovery-code-image-description =
     .aria-label = Жасырын мәтіні бар құжат.
 signin-totp-code-image-label =
     .aria-label = Жасырын 6 цифрлық коды бар құрылғы.
-# Used for an image of a key on a shield surrounded by 5 other icons representing information that can be recovered with the account recovery key.
-# Other icons and their meaning: Gear (settings), star (favorites), clock (history), magnifying glass (search) and lock (passwords).
-security-shield-aria-label =
-    .aria-label = Тіркелгіні қалпына келтіру кілтін бейнелейтін сурет.
 # Used for an image of a single key.
 recovery-key-image-aria-label =
     .aria-label = Тіркелгіні қалпына келтіру кілтін бейнелейтін сурет.
@@ -283,12 +274,6 @@ recovery-phone-image-description =
     .aria-label = Мәтіндік хабарлама арқылы кодты қабылдайтын мобильді құрылғы.
 recovery-phone-code-image-description =
     .aria-label = Мобильді құрылғыда алынған код.
-backup-recovery-phone-image-aria-label =
-    .aria-label = SMS жібере алатын мобильді құрылғы
-backup-authentication-codes-image-aria-label =
-    .aria-label = Кодтары бар құрылғы экраны
-sync-clouds-image-aria-label =
-    .aria-label = Синхрондау белгішесі бар бұлттар
 confetti-falling-image-aria-label =
     .aria-label = Шашылып жатқан конфетти анимациясы
 # In this context, “VPN” is a VPN service built into the Firefox browser, and generally isn't localized differently than “VPN”
@@ -397,6 +382,8 @@ pair-unsupported-hint-learn-more-link = Көбірек білу
 ## PasswordStrengthInline component
 ## These strings are conditions that need to be met to qualify as a strong password
 
+# Heading for the list of password requirements below. Shown in Settings; read by screen readers before the list on other screens.
+password-strength-balloon-heading = Парольге қойылатын талаптар
 password-strength-long-instruction = Басқа сайттарда пайдаланбаған берік пароль таңдаңыз. Оның қауіпсіздік талаптарына сай екенін тексеріңіз:
 password-strength-short-instruction = Берік пароль таңдаңыз:
 password-strength-inline-min-length = Кемінде 8 таңба
@@ -1435,7 +1422,6 @@ se-refresh-email =
 se-unverified-2 = расталмаған
 # Badge shown next to a secondary email that is not confirmed yet
 se-unverified-3 = Расталмаған
-
 se-resend-code-2 =
     Растау қажет. Кіріс немесе спам бумасында болмаса,
     <button>Растау кодын қайта жіберіңіз</button>.
@@ -1540,7 +1526,6 @@ auth-error-224 = Рұқсат кілті табылмады
 auth-error-225 = Рұқсат кілті әлдеқашан тіркелген
 # "one" means one of the user's existing passkeys, which they can delete in account settings.
 auth-error-226-2 = Рұқсат кілттерінің саны шегіне жетті. Жаңа кілт жасау үшін біреуін өшіріңіз.
-
 auth-error-227 = Рұқсат кілтімен аутентификация сәтсіз аяқталды
 auth-error-228 = Рұқсат кілтін тіркеу сәтсіз аяқталды
 auth-error-233 = Рұқсат кілтін жасау үшін құрылғыңызда немесе қауіпсіздік кілтінде экран құлпын, PIN кодын, саусақ ізін немесе бетті тануды орнатыңыз. Содан кейін қайталап көріңіз.
@@ -1577,41 +1562,33 @@ oauth-error-1000 = Бірдеңе дұрыс болмады. Бұл бетті �
 
 # Shown as a warning when the user cancels passkey setup, from the page or the browser prompt.
 passkey-registration-canceled-v3 = Рұқсат кілтін баптаудан бас тартылды. Қайталап көріңіз.
-
 # Shown as a warning when the browser prompt was dismissed, verification failed, or no authenticator was available.
 # Also shown as an error when the authenticator stopped responding partway through setup.
 passkey-registration-error-try-again = Рұқсат кілтін баптау сәтсіз аяқталды. Қайталап көріңіз.
-
 # Shown as a warning when the account already has passkeys and the browser prompt fails. Some browsers
 # report a duplicate passkey and a cancelled prompt the same way, so either may be the cause.
 # "Registered" means already saved to this Mozilla account. "This passkey" is the passkey that the
 # device or password manager already holds for the account.
 passkey-registration-error-not-allowed-existing-v2 = Рұқсат кілтін баптау сәтсіз аяқталды. Бұл кілт бұрыннан тіркелген болуы мүмкін.
-
 # Shown as a warning when the browser prompt was left open until it expired.
 passkey-registration-error-timeout-v2 = Рұқсат кілтін баптауға берілген уақыт аяқталды. Қайталап көріңіз.
-
 # Shown before setup starts, when the browser reports no passkey support.
 # "may" expresses uncertainty, not permission.
 passkey-registration-error-not-supported-v3 = Браузеріңіз немесе құрылғыңыз рұқсат кілттерін қолдамауы мүмкін.
-
 # Link label appended after passkey-registration-error-not-supported-v3, opens a SUMO support article.
 passkey-registration-error-not-supported-link = Көбірек білу
 # Shown when passkey setup fails and retrying is unlikely to help.
 passkey-registration-error-could-not-complete-v2 = Рұқсат кілтін баптау сәтсіз аяқталды.
-
 # Link label appended after a passkey setup error message, opens a SUMO support article.
 passkey-registration-error-could-not-complete-link = Көбірек білу
 # Shown when this device already holds a passkey for this account.
 # "Registered" means already saved to this Mozilla account. "This passkey" is the passkey that the
 # device or password manager already holds for the account.
 passkey-registration-error-invalid-state-v2 = Рұқсат кілтін баптау сәтсіз аяқталды. Бұл кілт бұрыннан тіркелген.
-
 # Shown when the chosen authenticator (for example, a security key or password manager) can’t meet the passkey requirements.
 # "Authenticator" means whatever stores the passkey (a device, security key, or password manager),
 # not an authenticator app that generates two-step authentication codes.
 passkey-registration-error-constraint-v2 = Рұқсат кілтін баптау сәтсіз аяқталды. Басқа аутентификатормен қайталап көріңіз.
-
 # Heading of the banner shown when passkey sign-in fails or is cancelled.
 passkey-authentication-trouble-heading = Рұқсат кілтімен кіру мүмкін болмады
 # Shown when a passkey sign-in doesn't complete. "Try again" means retry signing in with the
@@ -1622,18 +1599,16 @@ passkey-authentication-trouble-description = Қайталап көріңіз н�
 passkey-authentication-trouble-link = Рұқсат кілттерін пайдалану жолы
 # Shown in a warning (not error) banner when the passkey sign-in ceremony times out.
 passkey-authentication-error-timeout-v2 = Рұқсат кілтімен кіру уақыты аяқталды. Қайталап көріңіз.
-
-
 # Shown when the user tries to sign in with a passkey and the browser reports no passkey support.
 # "may" expresses uncertainty, not permission.
 passkey-authentication-error-not-supported-v3 = Браузеріңіз немесе құрылғыңыз рұқсат кілттерін қолдамауы мүмкін.
-
 # Shown when the passkey the user picked no longer exists on their account
 # (for example, they deleted it in account settings but it is still on their device).
 # "method" means another sign-in option on the page, such as a password.
 passkey-authentication-error-not-found-v2 = Рұқсат кілті танылмады. Басқа әдіспен кіріп көріңіз.
 
 ## Connect Another Device page
+
 # A user will only see this header if they are signed in. The header will be preceded by a green checkmark (rtl/ltr sensitive)
 connect-another-device-signed-in-header = { -brand-firefox } браузерінде тіркелгіңізге кірдіңіз
 # A "success" message visible to users who verified via email

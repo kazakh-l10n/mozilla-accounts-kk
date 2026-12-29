@@ -27,8 +27,8 @@
 # "accounts" should be lowercase in almost all cases. Uppercase is reserved for special use cases where headline case is necessary, for example legal document names and references.
 -product-mozilla-accounts =
     { $capitalization ->
-       *[lowercase] Mozilla тіркелгілері
         [uppercase] Mozilla тіркелгілері
+       *[lowercase] Mozilla тіркелгілері
     }
 # "account" should be localized and lowercase, "Firefox" must be treated as a brand.
 # This is used to refer to a user's account, e.g. "update your Firefox account ..."

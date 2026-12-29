@@ -274,18 +274,12 @@ postAddPasskey-learn-more = Көбірек білу
 postAddPasskey-requested-from = Сіз мұны келесі жерден сұрадыңыз:
 postAddPasskey-action = Тіркелгіні басқару
 postAddPassword-subject = Пароль жасалды
-
 postAddPassword-preview = Енді парольмен кіре аласыз
-
 postAddPassword-title = Пароль жасадыңыз
-
 postAddPassword-description = Енді { -product-mozilla-account } қызметіне парольмен кіре аласыз.
-
 # Colon is followed by user device info on a separate line (e.g., "Firefox Nightly on Mac OSX 10.11")
 postAddPassword-requested-from = Сұрау жіберілген құрылғы:
-
 postAddPassword-action = Тіркелгіні басқару
-
 postAddRecoveryPhone-subject = Қалпына келтіру телефоны қосылды
 postAddRecoveryPhone-preview = Тіркелгі екі қадамды аутентификациямен қорғалған
 postAddRecoveryPhone-title-v2 = Сіз қалпына келтіру телефон нөмірін қостыңыз

@@ -157,7 +157,6 @@ subscription-management-nav-free-trials = Тегін сынақ мерзімде
 subscription-management-nav-payment-details = Төлем мәліметтері
 subscription-management-nav-active-subscriptions = Белсенді жазылымдар
 subscription-management-nav-explore-products = { -brand-mozilla } өнімдерімен танысу
-
 subscription-management-payment-details-heading = Төлем мәліметтері
 subscription-management-email-label = Эл. пошта
 subscription-management-credit-balance-label = Шоттан шегеруге болатын қалдық
@@ -190,29 +189,18 @@ subscription-management-button-manage-subscription-aria = { $productName } жа�
 subscription-management-button-manage-subscription-1 = Жазылымды басқару
 # Heading for a section that lists other Mozilla products the customer can explore
 subscription-management-explore-products-heading = { -brand-mozilla } өнімдері
-
 # Accessible label for the list of Mozilla products the customer can explore
 subscription-management-explore-products-aria = Танысуға болатын { -brand-mozilla } өнімдері
-
 subscription-management-explore-vpn-name = { -product-mozilla-vpn }
-
 subscription-management-explore-vpn-description = Интернетке қауіпсіз қосылып, 30-дан астам елдегі серверлер арқылы Интернетті шолыңыз, видео көріңіз және жұмыс істеңіз. Интернетті жаңа қырынан таныңыз.
-
 subscription-management-explore-vpn-button = { -product-mozilla-vpn } қызметімен танысу
-
 subscription-management-explore-relay-name = { -product-firefox-relay }
-
 subscription-management-explore-relay-description = Нақты эл. пошта адресіңізді қорғап, кіріс хаттарды басқарыңыз.
-
 subscription-management-explore-relay-button = { -product-firefox-relay } қызметімен танысу
-
 subscription-management-explore-mdn-plus-name = { -product-mdn-plus }
-
 subscription-management-explore-mdn-plus-description = Әзірлеушілердің әзірлеушілерге арнап жасаған ресурстары. { -product-mdn } жобасын қолдаңыз және жинақтар, хабарландырулар мен кодты сынау алаңдары арқылы оны өзіңізге бейімдеңіз.
-
 # Button that links to the MDN Plus page, where people can support MDN
 subscription-management-explore-mdn-plus-button = { -product-mdn } жобасын қолдау
-
 error-payment-method-banner-title-expired-card = Мерзімі өткен карта
 error-payment-method-banner-message-add-new-card = Жазылымдарыңыздың үзілуін болдырмау үшін жаңа карта немесе төлем әдісін қосыңыз.
 error-payment-method-banner-label-update-payment-method = Төлем әдісін жаңарту
